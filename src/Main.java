@@ -48,9 +48,9 @@ public class Main {
         totalPenghasilan = gajiPokok + gajiLembur;
 
         System.out.println("\n=== HASIL PERHITUNGAN ===");
-        System.out.println("Gaji Pokok       : Rp. " + gajiPokok);
-        System.out.println("Gaji Lembur      : Rp. " + gajiLembur);
-        System.out.println("Total Penghasilan: Rp. " + totalPenghasilan);
+        System.out.println("Gaji Pokok       : Rp. " + (long) gajiPokok);
+        System.out.println("Gaji Lembur      : Rp. " + (long) gajiLembur);
+        System.out.println("Total Penghasilan: Rp. " + (long) totalPenghasilan);
 
         input.close();
     }
